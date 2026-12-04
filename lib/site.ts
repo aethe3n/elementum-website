@@ -2,7 +2,7 @@ export const site = {
   name: "Elementum Global",
   legalName: "Elementum Global LLC",
   url: "https://elementumglobal.com",
-  email: "info@elementumglobal.com",
+  email: "agent@elementumglobal.com",
   description:
     "Elementum Global is a U.S.-registered commodity sourcing and trade company connecting producers with international buyers of cacao, vanilla, coffee, pepper and more.",
 };

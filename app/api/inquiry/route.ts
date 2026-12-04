@@ -78,7 +78,7 @@ export async function POST(req: Request) {
   }
 
   const apiKey = process.env.RESEND_API_KEY;
-  const to = process.env.INQUIRY_TO || "info@elementumglobal.com";
+  const to = process.env.INQUIRY_TO || "agent@elementumglobal.com";
   const from = process.env.INQUIRY_FROM || "Elementum Global Website <website@elementumglobal.com>";
 
   if (!apiKey) {
