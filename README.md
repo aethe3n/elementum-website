@@ -4,7 +4,7 @@ Marketing site for [elementumglobal.com](https://elementumglobal.com): sustainab
 
 - **Stack:** Next.js 16 (App Router), React 19, TypeScript, plain CSS (`app/globals.css`), lucide-react icons
 - **Hosting:** Vercel (`main` → production)
-- **Inquiry form:** `components/InquiryForm.tsx` → `app/api/inquiry/route.ts` → email via [Resend](https://resend.com) to `info@elementumglobal.com`
+- **Inquiry form:** `components/InquiryForm.tsx` → `app/api/inquiry/route.ts` → email via [Resend](https://resend.com) to `agent@elementumglobal.com`
 
 ## Local development
 
@@ -19,7 +19,7 @@ npm run dev
 | Name | Purpose |
 | --- | --- |
 | `RESEND_API_KEY` | Resend API key used to send inquiry emails (required in production) |
-| `INQUIRY_TO` | Recipient, defaults to `info@elementumglobal.com` |
+| `INQUIRY_TO` | Recipient, defaults to `agent@elementumglobal.com` |
 | `INQUIRY_FROM` | Sender on a Resend-verified domain, defaults to `Elementum Global Website <website@elementumglobal.com>` |
 
 Without `RESEND_API_KEY` the form shows a friendly error with the email address as a fallback.
