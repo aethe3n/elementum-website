@@ -3,12 +3,13 @@
 import { useEffect, useState } from "react";
 import Image from "next/image";
 import { Menu, X, ArrowRight } from "lucide-react";
+import { bookCallHref } from "@/lib/site";
 
 const links = [
   { href: "/#products", label: "Products" },
   { href: "/#services", label: "What we do" },
-  { href: "/#sustainability", label: "Sustainability" },
-  { href: "/#faq", label: "FAQ" },
+  { href: "/#compliance", label: "Compliance" },
+  { href: "/#team", label: "Team" },
   { href: "/#inquiry", label: "Contact" },
 ];
 
@@ -49,8 +50,8 @@ export default function Header({ solid = false }: { solid?: boolean }) {
               </li>
             ))}
           </ul>
-          <a href="/#inquiry" className="btn btn--gold">
-            Get in touch
+          <a href={bookCallHref} className="btn btn--gold">
+            Book a call
           </a>
           <button
             type="button"
@@ -74,8 +75,8 @@ export default function Header({ solid = false }: { solid?: boolean }) {
             </li>
           ))}
         </ul>
-        <a href="/#inquiry" className="btn btn--dark" onClick={() => setOpen(false)} tabIndex={open ? 0 : -1}>
-          Get in touch <ArrowRight aria-hidden />
+        <a href={bookCallHref} className="btn btn--dark" onClick={() => setOpen(false)} tabIndex={open ? 0 : -1}>
+          Book a call <ArrowRight aria-hidden />
         </a>
       </div>
     </header>

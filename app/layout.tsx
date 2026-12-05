@@ -1,7 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Plus_Jakarta_Sans } from "next/font/google";
 import "./globals.css";
-import { site } from "@/lib/site";
+import { founders, site } from "@/lib/site";
 
 const jakarta = Plus_Jakarta_Sans({
   subsets: ["latin"],
@@ -13,7 +13,7 @@ const jakarta = Plus_Jakarta_Sans({
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: "Elementum Global — Commodity sourcing & trade",
+    default: "Elementum Global — African cacao, sourced at origin",
     template: "%s — Elementum Global",
   },
   description: site.description,
@@ -21,13 +21,13 @@ export const metadata: Metadata = {
     type: "website",
     url: site.url,
     siteName: site.name,
-    title: "Elementum Global — Agricultural commodities, sourced at origin",
+    title: "Elementum Global — African cacao, sourced at origin",
     description: site.description,
     locale: "en_US",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Elementum Global — Agricultural commodities, sourced at origin",
+    title: "Elementum Global — African cacao, sourced at origin",
     description: site.description,
   },
   alternates: { canonical: "/" },
@@ -46,8 +46,21 @@ const orgJsonLd = {
   name: site.legalName,
   url: site.url,
   logo: `${site.url}/images/logo-dark.png`,
+  address: {
+    "@type": "PostalAddress",
+    streetAddress: "108 West 13th Street",
+    addressLocality: "Wilmington",
+    addressRegion: "DE",
+    postalCode: "19801",
+    addressCountry: "US",
+  },
   email: site.email,
-  address: { "@type": "PostalAddress", addressRegion: "DE", addressCountry: "US" },
+  founder: founders.map((person) => ({
+    "@type": "Person",
+    name: person.name,
+    jobTitle: person.role,
+    ...(person.linkedIn ? { sameAs: person.linkedIn } : {}),
+  })),
   description: site.description,
 };
 
