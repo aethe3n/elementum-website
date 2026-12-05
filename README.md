@@ -1,6 +1,6 @@
 # Elementum Global — website
 
-Marketing site for [elementumglobal.com](https://elementumglobal.com): sustainable cacao sourcing and trade facilitation, with vanilla, coffee, pepper and expanding metals & minerals.
+Marketing site for [elementumglobal.com](https://elementumglobal.com). The active offer is Cameroon dry cacao beans, coordinated with our Douala exporter partner. Coffee, vanilla, pepper and metals are on request, not current supply. Inquiries go to `agent@elementumglobal.com`.
 
 - **Stack:** Next.js 16 (App Router), React 19, TypeScript, plain CSS (`app/globals.css`), lucide-react icons
 - **Hosting:** Vercel (`main` → production)

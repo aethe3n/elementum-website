@@ -17,12 +17,13 @@ export default function Privacy() {
         <div className="container">
           <span className="eyebrow">Legal</span>
           <h1>Privacy notice</h1>
-          <p className="updated">Last updated: November 2026</p>
+          <p className="updated">Last updated: 5 December 2026</p>
 
           <h2>Who we are</h2>
           <p>
             This website is operated by {site.legalName}, a limited liability company registered in Delaware, United
-            States. You can contact us about privacy at <a href={`mailto:${site.email}`}>{site.email}</a>.
+            States. Registered office: {site.registeredOffice}. You can contact us about privacy at{" "}
+            <a href={`mailto:${site.email}`}>{site.email}</a>.
           </p>
 
           <h2>What we collect</h2>
