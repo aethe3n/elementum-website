@@ -37,6 +37,12 @@ export default function Footer() {
             <ul role="list">
               <li><a href={`mailto:${site.email}`}>{site.email}</a></li>
               <li><a href="/#inquiry">Get in touch</a></li>
+              <li>
+                <a href={site.linkedIn} target="_blank" rel="noopener noreferrer">
+                  LinkedIn
+                  <span className="sr-only"> (opens in a new tab)</span>
+                </a>
+              </li>
               <li>Elementum Global LLC, a Delaware limited liability company.</li>
               <li>Registered office: 108 West 13th Street, Wilmington, Delaware 19801, United States</li>
             </ul>

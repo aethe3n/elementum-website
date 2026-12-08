@@ -3,6 +3,7 @@ export const site = {
   legalName: "Elementum Global LLC",
   url: "https://elementumglobal.com",
   email: "agent@elementumglobal.com",
+  linkedIn: "https://www.linkedin.com/company/elementumglobal",
   description:
     "Elementum Global is a U.S.-registered commodity sourcing and trade company connecting producers with international buyers of cacao, vanilla, coffee, pepper and more.",
 };
@@ -13,14 +14,14 @@ export const founders = [
     role: "Co-founder",
     initials: "JH",
     linkedIn: "https://www.linkedin.com/in/joshua--ho",
-    bio: "Joshua leads buyer relationships and commercial outreach for Elementum Global. He started out running a concierge service in Barcelona, later built a wholesale distribution business supplying retail stores, and now works in commodity trade, using his network to bring buyers and supply together.",
+    bio: "Joshua leads buyer relationships and commercial outreach for Elementum Global. He works in commodity trade, connecting buyers with supply.",
   },
   {
     name: "Brendan Ollivier",
     role: "Co-founder",
     initials: "BO",
     linkedIn: null,
-    bio: "Brendan works in global commodity trading, building on his family’s long-standing work trading commodities out of Africa. Elementum continues those relationships today.",
+    bio: "Brendan works in global commodity trading for Elementum Global. He keeps the company’s trading relationships active.",
   },
 ] as const;
 

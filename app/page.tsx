@@ -291,6 +291,13 @@ export default function Home() {
                 </li>
               ))}
             </ul>
+            <p className="team-follow" data-reveal>
+              <a className="team-link" href={site.linkedIn} target="_blank" rel="noopener noreferrer">
+                Follow us on LinkedIn
+                <ArrowUpRight aria-hidden />
+                <span className="sr-only"> (opens in a new tab)</span>
+              </a>
+            </p>
           </div>
         </section>
 

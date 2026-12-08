@@ -2230,6 +2230,11 @@ fieldset.field legend {
 .team-link:hover {
   color: var(--color-text);
 }
+.team-follow {
+  display: flex;
+  justify-content: center;
+  margin-top: var(--space-8);
+}
 @media (max-width: 860px) {
   .team {
     grid-template-columns: 1fr;
