@@ -14,14 +14,14 @@ export const founders = [
     role: "Co-founder",
     initials: "JH",
     linkedIn: "https://www.linkedin.com/in/joshua--ho",
-    bio: "Joshua leads buyer relationships and commercial outreach for Elementum Global. He works in commodity trade, connecting buyers with supply.",
+    bio: "Joshua co-founded Elementum Global and leads buyer relationships and commercial outreach. He connects international buyers with reliable supply.",
   },
   {
     name: "Brendan Ollivier",
     role: "Co-founder",
     initials: "BO",
     linkedIn: "https://www.linkedin.com/in/brendan-ollivier-6b07822a1/",
-    bio: "Brendan works in global commodity trading for Elementum Global. He keeps the company’s trading relationships active.",
+    bio: "Brendan co-founded Elementum Global and works across global commodity trading. He brings long-standing trade relationships in Africa and focuses on sourcing and keeping supply partnerships strong.",
   },
 ] as const;
 
