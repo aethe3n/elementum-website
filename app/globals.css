@@ -2163,3 +2163,85 @@ fieldset.field legend {
     grid-template-columns: 1fr;
   }
 }
+
+.team {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-5);
+  max-width: 1040px;
+  margin-inline: auto;
+}
+.team-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-divider);
+  border-radius: var(--radius-xl);
+  padding: clamp(var(--space-6), 3vw, var(--space-8));
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: var(--space-5);
+  align-items: start;
+}
+.avatar {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: var(--color-gold-highlight);
+  color: var(--color-gold-text);
+  font-weight: 800;
+  font-size: var(--text-lg);
+  letter-spacing: 0.04em;
+}
+.team-copy {
+  display: grid;
+  gap: var(--space-2);
+  min-width: 0;
+}
+.team-card h3 {
+  font-size: var(--text-lg);
+}
+.team-role {
+  font-size: var(--text-xs);
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-gold-text);
+}
+.team-card .team-copy > p:not(.team-role) {
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+}
+.team-link {
+  justify-self: start;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin-top: var(--space-3);
+  font-size: var(--text-sm);
+  font-weight: 700;
+  color: var(--color-gold-text);
+}
+.team-link svg {
+  width: 16px;
+  height: 16px;
+}
+.team-link:hover {
+  color: var(--color-text);
+}
+.team-follow {
+  display: flex;
+  justify-content: center;
+  margin-top: var(--space-8);
+}
+@media (max-width: 860px) {
+  .team {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 480px) {
+  .team-card {
+    grid-template-columns: 1fr;
+  }
+}
