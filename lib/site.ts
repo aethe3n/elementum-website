@@ -20,7 +20,7 @@ export const founders = [
     name: "Brendan Ollivier",
     role: "Co-founder",
     initials: "BO",
-    linkedIn: null,
+    linkedIn: "https://www.linkedin.com/in/brendan-ollivier-6b07822a1/",
     bio: "Brendan works in global commodity trading for Elementum Global. He keeps the company’s trading relationships active.",
   },
 ] as const;
