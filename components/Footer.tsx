@@ -28,6 +28,7 @@ export default function Footer() {
             <ul role="list">
               <li><a href="/#services">What we do</a></li>
               <li><a href="/#sustainability">Sustainability</a></li>
+              <li><a href="/#team">The team</a></li>
               <li><a href="/#faq">FAQ</a></li>
             </ul>
           </div>
@@ -36,7 +37,8 @@ export default function Footer() {
             <ul role="list">
               <li><a href={`mailto:${site.email}`}>{site.email}</a></li>
               <li><a href="/#inquiry">Get in touch</a></li>
-              <li>Delaware, USA</li>
+              <li>Elementum Global LLC, a Delaware limited liability company.</li>
+              <li>Registered office: 108 West 13th Street, Wilmington, Delaware 19801, United States</li>
             </ul>
           </div>
         </div>

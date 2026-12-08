@@ -1,11 +1,11 @@
 import Image from "next/image";
-import { ArrowRight, Building2, Factory, Handshake, HandHeart, Leaf, Mail, Network, Plus, Search, ShieldCheck, Ship, TreePine, TrendingUp } from "lucide-react";
+import { ArrowRight, ArrowUpRight, Building2, Factory, Handshake, HandHeart, Leaf, Mail, Network, Plus, Search, ShieldCheck, Ship, TreePine, TrendingUp } from "lucide-react";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import Reveal from "@/components/Reveal";
 import InquireLink from "@/components/InquireLink";
 import InquiryForm from "@/components/InquiryForm";
-import { site, type ProductValue } from "@/lib/site";
+import { founders, site, type ProductValue } from "@/lib/site";
 
 const products: { value: ProductValue; name: string; line: string; img: string; alt: string }[] = [
   { value: "cacao", name: "Cacao", line: "Our core focus.", img: "/images/cacao.webp", alt: "Cacao beans drying on a wooden rack" },
@@ -258,6 +258,39 @@ export default function Home() {
                 </details>
               ))}
             </div>
+          </div>
+        </section>
+
+        <section id="team" className="section" aria-labelledby="team-title">
+          <div className="container">
+            <div className="section-head section-head--center" data-reveal>
+              <span className="eyebrow">Team</span>
+              <h2 id="team-title" className="h2">
+                The <span className="accent">team.</span>
+              </h2>
+              <p className="lead">Elementum Global is owned and run by its two co-founders.</p>
+            </div>
+            <ul className="team" role="list">
+              {founders.map((person, i) => (
+                <li key={person.name} className="team-card" data-reveal style={{ ["--reveal-delay" as string]: `${i * 80}ms` }}>
+                  <div className="avatar" aria-hidden="true">
+                    {person.initials}
+                  </div>
+                  <div className="team-copy">
+                    <h3>{person.name}</h3>
+                    <p className="team-role">{person.role}</p>
+                    <p>{person.bio}</p>
+                    {person.linkedIn ? (
+                      <a className="team-link" href={person.linkedIn} target="_blank" rel="noopener noreferrer">
+                        <span aria-hidden="true">LinkedIn</span>
+                        <ArrowUpRight aria-hidden />
+                        <span className="sr-only">{person.name} on LinkedIn (opens in a new tab)</span>
+                      </a>
+                    ) : null}
+                  </div>
+                </li>
+              ))}
+            </ul>
           </div>
         </section>
 
