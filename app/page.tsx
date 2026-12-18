@@ -5,6 +5,7 @@ import Footer from "@/components/Footer";
 import Reveal from "@/components/Reveal";
 import InquireLink from "@/components/InquireLink";
 import InquiryForm from "@/components/InquiryForm";
+import CacaoSnapshot from "@/components/CacaoSnapshot";
 import { founders, site, type ProductValue } from "@/lib/site";
 
 const products: { value: ProductValue; name: string; line: string; img: string; alt: string }[] = [
@@ -237,6 +238,8 @@ export default function Home() {
             </ul>
           </div>
         </section>
+
+        <CacaoSnapshot />
 
         {/* FAQ */}
         <section id="faq" className="section section--sand" aria-labelledby="faq-title">

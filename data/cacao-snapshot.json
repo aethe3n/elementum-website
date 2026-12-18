@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "issue": {
+    "label": "Week of December 18, 2026",
+    "note": "Weekly updates resume January 2027"
+  },
+  "quotes": [
+    {
+      "id": "ice-new-york",
+      "venue": "ICE New York Cocoa",
+      "asOf": "17 Dec 2026 close",
+      "value": "$5,398/MT",
+      "change": "+3.91%",
+      "detail": "30-day high"
+    },
+    {
+      "id": "ice-london",
+      "venue": "ICE London Cocoa",
+      "asOf": "17 Dec 2026 close",
+      "value": "£4,544/MT",
+      "change": "+3.91%"
+    }
+  ],
+  "origin": {
+    "label": "Cameroon ONCC Reference",
+    "asOf": "15 Dec 2026",
+    "points": [
+      { "basis": "FOB", "value": "FCFA 3,304/kg" },
+      { "basis": "CIF", "value": "FCFA 3,385/kg" },
+      { "basis": "Douala buying", "value": "FCFA 2,700–2,800/kg" }
+    ]
+  },
+  "eudr": {
+    "label": "EUDR Watch",
+    "regulation": "EU Regulation 2023/1115",
+    "headline": "Applies from 30 December 2026 for cocoa (HS 1801).",
+    "detail": "EU operators filing TRACES NT Due Diligence Statements require plot-level geolocation (GeoJSON polygons for plots >4 ha, GPS points for plots ≤4 ha) and deforestation-free verification against the 31 Dec 2020 cutoff."
+  },
+  "marketNote": "Cocoa futures rallied to a 30-day high on 17 December. Cameroon ONCC reference benchmarks held firm into year-end. European buyers entering the first quarter of 2027 are prioritizing lot-level traceability documentation ahead of the 30 December EUDR deadline.",
+  "sources": "Public reference benchmarks from ICE Futures, Cameroon ONCC bulletins, and EU Regulation 2023/1115.",
+  "disclaimer": "Informational only; not a binding offer."
+}

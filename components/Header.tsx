@@ -8,6 +8,7 @@ const links = [
   { href: "/#products", label: "Products" },
   { href: "/#services", label: "What we do" },
   { href: "/#sustainability", label: "Sustainability" },
+  { href: "/#snapshot", label: "Snapshot" },
   { href: "/#faq", label: "FAQ" },
   { href: "/#team", label: "Team" },
   { href: "/#inquiry", label: "Contact" },
