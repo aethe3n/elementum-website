@@ -28,6 +28,7 @@ export default function Footer() {
             <ul role="list">
               <li><a href="/#services">What we do</a></li>
               <li><a href="/#sustainability">Sustainability</a></li>
+              <li><a href="/#snapshot">Cacao snapshot</a></li>
               <li><a href="/#team">The team</a></li>
               <li><a href="/#faq">FAQ</a></li>
             </ul>
