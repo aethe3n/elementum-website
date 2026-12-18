@@ -59,6 +59,7 @@ export default function CacaoSnapshot() {
                   </div>
                 ))}
               </dl>
+              <p className="snapshot-origin-note">Public ONCC bulletin — not an Elementum offer.</p>
             </article>
           </div>
 
