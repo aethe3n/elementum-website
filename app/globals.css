@@ -2051,9 +2051,13 @@ fieldset.field legend {
   aspect-ratio: 4 / 3;
 }
 .simple-products {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
   gap: var(--space-5);
+}
+.simple-products .simple-product {
+  width: calc((100% - 4 * var(--space-5)) / 5);
 }
 .simple-product {
   background: var(--color-surface);
@@ -2086,8 +2090,10 @@ fieldset.field legend {
 }
 .simple-product-body {
   padding: var(--space-5) var(--space-6) var(--space-6);
-  display: grid;
+  display: flex;
+  flex-direction: column;
   gap: var(--space-2);
+  flex: 1;
 }
 .simple-product h3 {
   font-size: var(--text-lg);
@@ -2097,19 +2103,25 @@ fieldset.field legend {
   color: var(--color-text-muted);
 }
 .simple-product .product-link {
-  margin-top: var(--space-2);
+  margin-top: auto;
+  padding-top: var(--space-2);
 }
 .expand-card {
   min-height: 280px;
 }
-@media (max-width: 1024px) {
-  .simple-products {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+@media (max-width: 1199px) {
+  .simple-products .simple-product {
+    width: calc((100% - 2 * var(--space-5)) / 3);
+  }
+}
+@media (max-width: 760px) {
+  .simple-products .simple-product {
+    width: calc((100% - var(--space-5)) / 2);
   }
 }
 @media (max-width: 520px) {
-  .simple-products {
-    grid-template-columns: 1fr;
+  .simple-products .simple-product {
+    width: 100%;
   }
   .simple-product-media {
     aspect-ratio: 4 / 3;

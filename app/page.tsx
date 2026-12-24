@@ -13,6 +13,7 @@ const products: { value: ProductValue; name: string; line: string; img: string; 
   { value: "vanilla", name: "Vanilla", line: "Cured vanilla beans.", img: "/images/vanilla.webp", alt: "Bundle of cured vanilla beans" },
   { value: "coffee", name: "Coffee", line: "Green coffee.", img: "/images/coffee.webp", alt: "Ripe coffee cherries on the branch" },
   { value: "pepper", name: "Pepper", line: "Whole pepper and spices.", img: "/images/pepper.webp", alt: "Black peppercorns and green pepper berries" },
+  { value: "prunus-africana", name: "Prunus africana", line: "Prunus africana bark.", img: "/images/prunus.webp", alt: "Dried Prunus africana bark pieces" },
 ];
 
 const faqs = [
@@ -112,7 +113,7 @@ export default function Home() {
               {products.map((p, i) => (
                 <article key={p.value} className="simple-product" data-reveal style={{ ["--reveal-delay" as string]: `${i * 70}ms` }}>
                   <div className="simple-product-media">
-                    <Image src={p.img} alt={p.alt} fill sizes="(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 25vw" />
+                    <Image src={p.img} alt={p.alt} fill sizes="(max-width: 520px) 100vw, (max-width: 760px) 50vw, (max-width: 1199px) 33vw, 20vw" />
                   </div>
                   <div className="simple-product-body">
                     <h3>{p.name}</h3>
