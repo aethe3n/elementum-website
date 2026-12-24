@@ -30,6 +30,7 @@ export const productOptions = [
   { value: "vanilla", label: "Vanilla" },
   { value: "coffee", label: "Coffee" },
   { value: "pepper", label: "Pepper" },
+  { value: "prunus-africana", label: "Prunus africana" },
   { value: "metals-minerals", label: "Metals & minerals" },
   { value: "other-agri", label: "Other agricultural products" },
 ] as const;
